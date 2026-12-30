@@ -1,0 +1,9 @@
+id: frame
+title: frame
+parts: [body.md]
+citations:
+  - node: claim:rider-missing-incident
+    role: inciting incident
+links:
+  - to: what-it-buys
+    type: leads-to

@@ -1,0 +1,8 @@
+{
+  "name": "essay-builder",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": { "essay": "src/cli.js" },
+  "scripts": { "test": "bun test" },
+  "dependencies": { "fengari": "^0.1.5" }
+}

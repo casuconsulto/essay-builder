@@ -1,0 +1,27 @@
+piece: provenance, compiled
+kind: essay
+status: proof-slice
+outline: outline.md
+sections:
+  - id: frame
+    manifest: sections/frame/section.yaml
+  - id: what-it-buys
+    manifest: sections/what-it-buys/section.yaml
+participants:
+  oz_brought:
+    - the provenance practice itself, years of it
+    - the hard-requirement ruling after the missing-rider incident
+  tacitus_brought:
+    - manifest/ir framing and the layer model
+    - the words in this artifact, from the record above
+decisions:
+  - id: decision:files-git-truth
+    reason: platform death is this project's biography; files survive it
+distribution:
+  - venue: blog
+    appendix: true
+    canonical: true
+    approval: automatic
+  - venue: substack
+    appendix: link-back
+    approval: go-required
